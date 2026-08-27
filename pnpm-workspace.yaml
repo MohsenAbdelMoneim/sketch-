@@ -1,0 +1,3 @@
+# Managed preview runner compatibility only; npm remains the official project manager.
+allowBuilds:
+  esbuild: true
